@@ -18,9 +18,10 @@ This introduces "noise" into the gradient estimation, which can be viewed as a f
 Given a loss function $J(\theta)$ parameterized by weights $\theta$, and a dataset with inputs $x$ and targets $y$.
 
 The standard Gradient Descent update is:
-$$\theta_{t+1} = \theta_t - \eta \cdot \nabla_\theta J(\theta_t; X_{all})$$
 
+$$\theta_{t+1} = \theta_t - \eta \cdot \nabla_\theta J(\theta_t; X_{all})$$
 **The SGD update** uses just one sample $(x^{(i)}, y^{(i)})$:
+
 $$\theta_{t+1} = \theta_t - \eta \cdot \nabla_\theta J(\theta_t; x^{(i)}, y^{(i)})$$
 
 Where:
@@ -33,9 +34,9 @@ Where:
 
 1. **Shuffle** the training dataset randomly.
 2. **Iterate** over the dataset $i = 1$ to $m$:
-   3. Compute gradient $\nabla L$ for sample $i$.
-   4. Update weights $\theta \leftarrow \theta - \eta \nabla L$.
-5. Repeat for $E$ epochs or until convergence.
+	1. Compute gradient $\nabla L$ for sample $i$.
+	2. Update weights $\theta \leftarrow \theta - \eta \nabla L$.
+3. Repeat for $E$ epochs or until convergence.
 
 ### Python Implementation
 ```python
