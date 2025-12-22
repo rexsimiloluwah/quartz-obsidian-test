@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-22.04 
     steps:
-      - uses: actions/checkout@v4 
+      - uses: actions/checkout@v6 
         with:
           fetch-depth: 0 # Fetch all history for the git info 
 
@@ -28,7 +28,7 @@ jobs:
           version: 9
 
       # Setup Node
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: "pnpm" # Enable caching for speed
@@ -42,7 +42,7 @@ jobs:
         run: pnpm quartz build
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: public
 
