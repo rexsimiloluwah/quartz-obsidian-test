@@ -20,9 +20,11 @@ Given a loss function $J(\theta)$ parameterized by weights $\theta$, and a datas
 The standard Gradient Descent update is:
 
 $$\theta_{t+1} = \theta_t - \eta \cdot \nabla_\theta J(\theta_t; X_{all})$$
+
 **The SGD update** uses just one sample $(x^{(i)}, y^{(i)})$:
 
 $$\theta_{t+1} = \theta_t - \eta \cdot \nabla_\theta J(\theta_t; x^{(i)}, y^{(i)})$$
+
 
 Where:
 * $\eta$ (eta) is the ==learning rate==.
